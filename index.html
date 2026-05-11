@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Condat Poulainville</title>
+<meta charset="utf-8">
+<meta name="viewport" content="target-densitydpi=device-dpi, width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, minimal-ui" />
+<style> @-ms-viewport { width: device-width; } </style>
+<link rel="stylesheet" href="vendor/reset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="multiple-scenes ">
+
+<div id="pano"></div>
+
+<div id="sceneList">
+  <ul class="scenes">
+    
+      <a href="javascript:void(0)" class="scene" data-id="0-avant">
+        <li class="text">avant</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="1-boutique">
+        <li class="text">boutique</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="2-rdc-jardin1">
+        <li class="text">rdc jardin1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="3-entree-rdc">
+        <li class="text">entree rdc</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="4-rdc-rue">
+        <li class="text">rdc rue</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="5-rdc-jardin2">
+        <li class="text">rdc jardin2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="6-rdc-escalier">
+        <li class="text">rdc escalier</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="7-arriere">
+        <li class="text">arriere</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="8-jardin-maison">
+        <li class="text">jardin maison</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="9-jardin-portail">
+        <li class="text">jardin portail</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="10-atelier">
+        <li class="text">atelier</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="11-1-palier">
+        <li class="text">1 palier</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="12-1-cuisine">
+        <li class="text">1 cuisine</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="13-1-salon">
+        <li class="text">1 salon</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="14-1-chambre-1">
+        <li class="text">1 chambre 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="15-1-chambre-2">
+        <li class="text">1 chambre 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="16-1-chambre-3">
+        <li class="text">1 chambre 3</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="17-1-wc">
+        <li class="text">1 wc</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="18-1-2-palier">
+        <li class="text">1-2 palier</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="19-2-palier">
+        <li class="text">2 palier</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="20-2-cuisine">
+        <li class="text">2 cuisine</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="21-2-chambre-rue">
+        <li class="text">2 chambre rue</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="22-2-couloir">
+        <li class="text">2 couloir</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="23-2-chambre-rue-2">
+        <li class="text">2 chambre rue 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="24-3-grenier-porte">
+        <li class="text">3 grenier porte</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="25-3-grenier-2">
+        <li class="text">3 grenier 2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="26-3-grenier-1">
+        <li class="text">3 grenier 1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="27-dependance-rdc">
+        <li class="text">dependance rdc</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="28-1-dependance-">
+        <li class="text">1 dependance </li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="29-1-dependance-chambre">
+        <li class="text">1 dependance chambre</li>
+      </a>
+    
+  </ul>
+</div>
+
+<div id="titleBar">
+  <h1 class="sceneName"></h1>
+</div>
+
+<a href="javascript:void(0)" id="autorotateToggle">
+  <img class="icon off" src="img/play.png">
+  <img class="icon on" src="img/pause.png">
+</a>
+
+<a href="javascript:void(0)" id="fullscreenToggle">
+  <img class="icon off" src="img/fullscreen.png">
+  <img class="icon on" src="img/windowed.png">
+</a>
+
+<a href="javascript:void(0)" id="sceneListToggle">
+  <img class="icon off" src="img/expand.png">
+  <img class="icon on" src="img/collapse.png">
+</a>
+
+<a href="javascript:void(0)" id="viewUp" class="viewControlButton viewControlButton-1">
+  <img class="icon" src="img/up.png">
+</a>
+<a href="javascript:void(0)" id="viewDown" class="viewControlButton viewControlButton-2">
+  <img class="icon" src="img/down.png">
+</a>
+<a href="javascript:void(0)" id="viewLeft" class="viewControlButton viewControlButton-3">
+  <img class="icon" src="img/left.png">
+</a>
+<a href="javascript:void(0)" id="viewRight" class="viewControlButton viewControlButton-4">
+  <img class="icon" src="img/right.png">
+</a>
+<a href="javascript:void(0)" id="viewIn" class="viewControlButton viewControlButton-5">
+  <img class="icon" src="img/plus.png">
+</a>
+<a href="javascript:void(0)" id="viewOut" class="viewControlButton viewControlButton-6">
+  <img class="icon" src="img/minus.png">
+</a>
+
+<script src="vendor/screenfull.min.js" ></script>
+<script src="vendor/bowser.min.js" ></script>
+<script src="vendor/marzipano.js" ></script>
+
+<script src="data.js"></script>
+<script src="index.js"></script>
+
+</body>
+</html>
